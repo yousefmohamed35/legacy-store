@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Gradient splash screen -->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- الخلفية Gradient -->
+    <item>
+        <shape android:shape="rectangle">
+            <gradient
+                android:startColor="#6E5AA7"   
+                android:endColor="#DAD2EF"    
+                android:angle="45"/>              
+        </shape>
+    </item>
+
+    <!-- تعليق: الصورة Native logo مش مستخدمة، الـ Flutter يتحكم فيه بعد فتح التطبيق -->
+    <!--
+    <item android:gravity="center">
+        <bitmap
+            android:src="@mipmap/launch_image" />
+    </item>
+    -->
+
+</layer-list>
