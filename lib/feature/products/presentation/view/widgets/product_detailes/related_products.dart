@@ -6,10 +6,9 @@ import 'package:legacy_store/core/services/navigation/app_router.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
-
 import '../../../../../home/presentation/view/widgets/header_title_text.dart';
-import '../../../../../home/presentation/view/widgets/product_card.dart';
 import '../../../manager/products_cubit/products_cubit.dart';
+import 'related_product_card.dart';
 
 class RelatedProducts extends StatelessWidget {
   const RelatedProducts({super.key, required this.productId});
@@ -38,13 +37,13 @@ class RelatedProducts extends StatelessWidget {
                 ),
                 10.toHeight.verticalSpace,
                 SizedBox(
-                  height: 310.toHeight,
+                  height: 250.toHeight,
                   child: ListView.builder(
                     padding: EdgeInsets.only(
                       left: context.isRtl ? 0 : 16,
                       right: context.isRtl ? 16 : 0,
                     ),
-                    itemCount: data.length >= 5 ? 5 : data.length,
+                    itemCount: data.length >= 10 ? 10 : data.length,
                     scrollDirection: Axis.horizontal,
                     shrinkWrap: true,
                     itemBuilder: (context, index) {
@@ -53,10 +52,7 @@ class RelatedProducts extends StatelessWidget {
                           left: context.isRtl ? 8 : 0,
                           right: context.isRtl ? 0 : 8,
                         ),
-                        child: SizedBox(
-                          width: 200.toWidth,
-                          child: ProductCard(product: data[index]),
-                        ),
+                        child: RelatedProductCard(data: data[index]),
                       );
                     },
                   ),
@@ -69,3 +65,4 @@ class RelatedProducts extends StatelessWidget {
     );
   }
 }
+

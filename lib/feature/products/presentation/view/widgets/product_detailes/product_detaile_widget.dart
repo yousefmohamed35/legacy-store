@@ -8,7 +8,6 @@ import 'package:flutter_widget_from_html/flutter_widget_from_html.dart';
 import '../../../../../../core/presentation/widgets/app_cached_network_image.dart';
 import '../../../../../../core/presentation/widgets/chip_choice_filter.dart';
 import '../../../../../../core/presentation/widgets/increase_and_decrease_row.dart';
-import '../../../../../../core/presentation/widgets/rating_widgets.dart';
 import '../../../../../../core/utilities/theme/app_colors.dart';
 import 'product_category_detailes.dart';
 
@@ -114,35 +113,22 @@ class _ProductDetailWidgetState extends State<ProductDetailWidget> {
           ),
           10.toHeight.verticalSpace,
           if (selectedVariantName != null) ...[
-            Row(
-              mainAxisAlignment: MainAxisAlignment.center,
-              children: [
-                Column(
-                  children: [
-                    Text(
-                      'width: $width',
-                      style: context.textTheme.bodyMedium?.copyWith(
-                        fontSize: 16.toFont,
-                        color: AppColors.primaryColor,
-                      ),
-                    ),
-                    10.toHeight.verticalSpace,
-                    IncreaseAndDecreaseRow(
-                      totalQuantity: quantity,
-                      onQuantityChanged: (quantity) => widget.onChanged(
-                        variantName: selectedVariantName!,
-                        quantity: quantity,
-                      ),
-                    ),
-                  ],
-                ),
-              ],
+            10.toHeight.verticalSpace,
+            IncreaseAndDecreaseRow(
+              totalQuantity: quantity,
+              onQuantityChanged: (quantity) => widget.onChanged(
+                variantName: selectedVariantName!,
+                quantity: quantity,
+              ),
             ),
             10.toHeight.verticalSpace,
           ],
+          Divider(height: 40.toHeight),
           Text(
             '${context.locale.productDetails}:',
-            style: context.textTheme.bodyMedium?.copyWith(fontSize: 16.toFont),
+            style: context.textTheme.labelSmall?.copyWith(
+              color: AppColors.textGray,
+            ),
           ),
           10.toHeight.verticalSpace,
           HtmlWidget(

@@ -3,6 +3,7 @@ import 'package:legacy_store/core/presentation/widgets/increase_and_decrease_wid
 import 'package:legacy_store/core/services/core_utils/screen_util.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_screenutil/flutter_screenutil.dart';
+import 'package:legacy_store/core/utilities/theme/app_colors.dart';
 
 class IncreaseAndDecreaseRow extends StatefulWidget {
   const IncreaseAndDecreaseRow({
@@ -36,34 +37,22 @@ class _IncreaseAndDecreaseRowState extends State<IncreaseAndDecreaseRow> {
   Widget build(BuildContext context) {
     return widget.totalQuantity == 0
         ? Text('out of stock')
-        : Container(
-            padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 6),
-            decoration: BoxDecoration(
-              borderRadius: BorderRadius.circular(12),
-              border: Border.all(color: Colors.grey.shade300),
-            ),
-            child: Column(
-              children: [
-                Text(
-                  '${context.locale.quantity}: ${widget.totalQuantity}',
-                  style: context.textTheme.labelSmall,
+        : Row(
+            mainAxisAlignment: MainAxisAlignment.start,
+            children: [
+              Text(
+                'Quantity: ',
+                style: context.textTheme.labelSmall?.copyWith(
+                  color: AppColors.textGray,
                 ),
-                10.toHeight.verticalSpace,
-                Row(
-                  mainAxisSize: MainAxisSize.min,
-                  children: [
-                    IncreaseAndDecreaseWidget(onTap: increase, icon: Icons.add),
-                    8.toWidth.horizontalSpace,
-                    Text(quantity.toString()),
-                    8.toWidth.horizontalSpace,
-                    IncreaseAndDecreaseWidget(
-                      onTap: decrease,
-                      icon: Icons.remove,
-                    ),
-                  ],
-                ),
-              ],
-            ),
+              ),
+              16.toWidth.horizontalSpace,
+              IncreaseAndDecreaseWidget(onTap: increase, icon: Icons.add),
+              12.toWidth.horizontalSpace,
+              Text(quantity.toString()),
+              12.toWidth.horizontalSpace,
+              IncreaseAndDecreaseWidget(onTap: decrease, icon: Icons.remove),
+            ],
           );
   }
 }

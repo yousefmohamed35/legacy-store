@@ -44,10 +44,10 @@ class _ProductDetailesBodyState extends State<ProductDetailesBody> {
               children: [
                 ProductDetailsIconHeader(),
                 10.toHeight.verticalSpace,
-                // SpannerOfferWidget(
-                //   text:
-                //       'ORDER 2 ITEMS TO GET A DELIVERY DISCOUNT - ORDER 3 OR MORE FOR FREE SHIPPING',
-                // ),
+                SpannerOfferWidget(
+                  text:
+                      'ORDER 2 ITEMS TO GET A DELIVERY DISCOUNT - ORDER 3 OR MORE FOR FREE SHIPPING',
+                ),
                 InkWell(
                   onTap: () {
                     context.pushRoute(
@@ -71,7 +71,7 @@ class _ProductDetailesBodyState extends State<ProductDetailesBody> {
                       },
                 ),
                 20.toHeight.verticalSpace,
-
+                Divider(height: 40.toHeight),
                 RelatedProducts(productId: widget.product.id!),
                 30.toHeight.verticalSpace,
               ],

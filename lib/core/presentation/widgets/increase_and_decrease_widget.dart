@@ -11,10 +11,10 @@ class IncreaseAndDecreaseWidget extends StatelessWidget {
       onTap: onTap,
       borderRadius: BorderRadius.circular(50),
       child: Container(
-        padding: const EdgeInsets.all(6),
+        padding: const EdgeInsets.all(4),
         decoration: BoxDecoration(
           shape: BoxShape.circle,
-          border: Border.all(color: AppColors.primaryColor),
+          border: Border.all(color: AppColors.secondaryDark),
         ),
         child: Icon(icon, size: 18),
       ),
