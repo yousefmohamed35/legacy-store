@@ -92,7 +92,7 @@ class _ChipChoiceFilterState<T> extends State<ChipChoiceFilter<T>> {
                     padding: const EdgeInsets.symmetric(horizontal: 4),
                     color: AppColors.textFieldFilledColor,
                     child: Text(
-                      'w:5 , l:10',
+                      e.description!,
                       style: context.textTheme.labelSmall?.copyWith(
                         color: AppColors.secondText,
                       ),

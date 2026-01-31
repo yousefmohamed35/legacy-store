@@ -13,4 +13,5 @@ class AppRoutes {
   static const String contactUsViewRoute = '/contactUsView';
   static const String subscriptionViewRoute = '/subscriptionView';
   static const String recieptViewRoute = '/recieptView';
+  static const String zoomDetailsImageRoute = '/zoomDetailsImage';
 }

@@ -4,11 +4,13 @@ class GenericDropdownMenuItem<T> extends Equatable {
   final String title;
   final String? image;
   final T? value;
+  final String? description;
   final bool isEnabled;
   final int? id;
   final int? cost;
 
-  const GenericDropdownMenuItem({
+  const GenericDropdownMenuItem( {
+    this.description,
     required this.title,
     this.value,
     this.id,
@@ -18,5 +20,5 @@ class GenericDropdownMenuItem<T> extends Equatable {
   });
 
   @override
-  List<Object?> get props => [title, image, id, value, isEnabled, cost];
+  List<Object?> get props => [title, image, id, value, isEnabled, cost, description];
 }

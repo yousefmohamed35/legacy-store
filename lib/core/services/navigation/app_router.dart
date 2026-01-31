@@ -22,6 +22,7 @@ import '../../../feature/subscribe/presentation/view/subscription_view_page.dart
 import '../../../layouts/home_layout/presentation/view/home_base_page.dart';
 import '../../data/enums/enums.dart';
 import '../../presentation/pages/success_page.dart';
+import '../../presentation/widgets/zoom_detailes_image_page.dart';
 
 part 'app_router.gr.dart';
 
@@ -71,6 +72,10 @@ class AppRouter extends RootStackRouter {
       path: AppRoutes.subscriptionViewRoute,
     ),
     AutoRoute(page: RecieptViewRoute.page, path: AppRoutes.recieptViewRoute),
+    AutoRoute(
+      page: ZoomDetailImageRoute.page,
+      path: AppRoutes.zoomDetailsImageRoute,
+    ),
   ];
 }
 

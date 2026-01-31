@@ -85,7 +85,7 @@ class _HomeServices implements HomeServices {
     final _headers = <String, dynamic>{};
     final _data = <String, dynamic>{};
     if (search != null) {
-      _data.addAll(search);
+      _data.addAll(search!);
     }
     final _options = _setStreamType<ProductModel>(
       Options(method: 'GET', headers: _headers, extra: _extra)

@@ -481,3 +481,55 @@ class SuccessRouteArgs {
       subtitle.hashCode ^
       actionWidget.hashCode;
 }
+
+/// generated route for
+/// [ZoomDetailImagePage]
+class ZoomDetailImageRoute extends PageRouteInfo<ZoomDetailImageRouteArgs> {
+  ZoomDetailImageRoute({
+    Key? key,
+    required List<String> imageLinks,
+    int? index,
+    List<PageRouteInfo>? children,
+  }) : super(
+         ZoomDetailImageRoute.name,
+         args: ZoomDetailImageRouteArgs(
+           key: key,
+           imageLinks: imageLinks,
+           index: index,
+         ),
+         initialChildren: children,
+       );
+
+  static const String name = 'ZoomDetailImageRoute';
+
+  static PageInfo page = PageInfo(
+    name,
+    builder: (data) {
+      final args = data.argsAs<ZoomDetailImageRouteArgs>();
+      return ZoomDetailImagePage(
+        key: args.key,
+        imageLinks: args.imageLinks,
+        index: args.index,
+      );
+    },
+  );
+}
+
+class ZoomDetailImageRouteArgs {
+  const ZoomDetailImageRouteArgs({
+    this.key,
+    required this.imageLinks,
+    this.index,
+  });
+
+  final Key? key;
+
+  final List<String> imageLinks;
+
+  final int? index;
+
+  @override
+  String toString() {
+    return 'ZoomDetailImageRouteArgs{key: $key, imageLinks: $imageLinks, index: $index}';
+  }
+}

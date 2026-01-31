@@ -44,15 +44,15 @@ class _ProductDetailesBodyState extends State<ProductDetailesBody> {
               children: [
                 ProductDetailsIconHeader(),
                 10.toHeight.verticalSpace,
-                SpannerOfferWidget(
-                  text:
-                      'ORDER 2 ITEMS TO GET A DELIVERY DISCOUNT - ORDER 3 OR MORE FOR FREE SHIPPING',
-                ),
+                // SpannerOfferWidget(
+                //   text:
+                //       'ORDER 2 ITEMS TO GET A DELIVERY DISCOUNT - ORDER 3 OR MORE FOR FREE SHIPPING',
+                // ),
                 InkWell(
                   onTap: () {
-                    // context.pushRoute(ZoomDetailImagePageRoute(
-                    //   imageLinks: widget.product.photos!,
-                    // ));
+                    context.pushRoute(
+                      ZoomDetailImageRoute(imageLinks: widget.product.photos!),
+                    );
                   },
                   child: ImagesViewerPageView(
                     images: (widget.product.photos!),

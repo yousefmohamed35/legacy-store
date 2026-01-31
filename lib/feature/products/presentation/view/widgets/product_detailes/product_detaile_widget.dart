@@ -80,8 +80,11 @@ class _ProductDetailWidgetState extends State<ProductDetailWidget> {
           ChipChoiceFilter(
             items: widget.product.stocks!
                 .map(
-                  (e) =>
-                      GenericDropdownMenuItem(title: e.variant!, value: e.id),
+                  (e) => GenericDropdownMenuItem(
+                    title: e.variant!,
+                    value: e.id,
+                    description: 'w: ${e.width}',
+                  ),
                 )
                 .toList(),
             onSelect: (value) {
